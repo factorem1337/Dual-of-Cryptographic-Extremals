@@ -1,0 +1,2 @@
+# Extremal-Correlations-with-cryptographic-properties
+Codes related to the extremal correlations generating maximum randomness, keyrate one or both in General probabilistic theories and quantum theory

@@ -1,0 +1,19 @@
+use application "polytope";
+
+open(INPUT, "< inequalities.txt");
+my $inequalities = new Matrix<Rational>(<INPUT>);
+
+open(INPUT, "< equations.txt");
+my $equations = new Matrix<Rational>(<INPUT>);
+
+my $p = new Polytope(INEQUALITIES=>$inequalities, EQUATIONS=>$equations);
+
+print("Printing inequalities\n");
+print_constraints($p->INEQUALITIES);
+print("--------------------------------------------------------------------------\n");
+print("Printing Equations \n");
+print_constraints($p->EQUATIONS);
+print $p->BOUNDED;
+print("--------------------------------------------------------------------------\n");
+print("MR+NS Vertices\n");
+print ($p->VERTICES);
